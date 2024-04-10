@@ -1,4 +1,4 @@
-Grupo de Desenvolvedores: Vinícius Ambrosano Melo - 10416945 / Renan Silva Nunes - 10416905
+Grupo de Desenvolvedores: Vinícius Ambrosano Melo - 10416945 / Renan Silva Nunes - 10416905 / Alan Cardoso
 
 Comunidade Local: Estudantes de Biologia do Mackenzie
 
